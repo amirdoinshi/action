@@ -1,0 +1,24 @@
+{
+  "message_id": "20043",
+  "channel": "SIXGAG",
+  "channel_url": "https://telegram.me/s/SIXGAG",
+  "content": "[#meme](?q=%23meme)  \n[@SIXGAG](https://t.me/SIXGAG)",
+  "timestamp": "23:42",
+  "photo_url": "https://cdn4.telesco.pe/file/Xow7gFLac-U-ysqAnoz4kBKS2w8OL3EaLYrHAl1eoaCCxsRAGCV3NHqhpNqMHGSpAR4jlFuU6p81GZukvTtjHiu_Pr-RYmywYaH4J8sdfGDejGWLVchJlY5zYMkhEEyXwnqd6ZU78KXCu053Pz823jqJkLrwIpMxmuQqedOI0HEyh-Op3zmf0uUBtBQXjiGUNY8Id94GtoR-59qY2bMIqXUBjpt9Xm1XoPENYXXywI4RX7sKqslQ2lG_E6aOA1skWoiu3t9n8BRr89qT0T80hnq9CYTboSggp6iCXaMKPKpQOmShzOkjdUQ5-Q0tgt63faRJtM_5Vc7q6QZTRTYY1g.jpg",
+  "photo_count": 1,
+  "video_url": null,
+  "video_thumb_url": null,
+  "audio_url": null,
+  "document_url": null,
+  "document_filename": null,
+  "document_description": null,
+  "telegram_post_link": "https://t.me/SIXGAG/20043",
+  "downloaded_media": [
+    {
+      "type": "photo",
+      "filename": "SIXGAG_20043_photo_0.jpg",
+      "size": 78507
+    }
+  ],
+  "fetched_at": "2026-11-28T20:48:55Z"
+}
