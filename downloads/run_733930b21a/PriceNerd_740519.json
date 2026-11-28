@@ -1,0 +1,24 @@
+{
+  "message_id": "740519",
+  "channel": "PriceNerd",
+  "channel_url": "https://telegram.me/s/PriceNerd",
+  "content": "🪙 توقف معاملات تتر در صرافیای ایرانی",
+  "timestamp": "23:06",
+  "photo_url": null,
+  "photo_count": 0,
+  "video_url": null,
+  "video_thumb_url": null,
+  "audio_url": "https://cdn4.telesco.pe/file/aa41477c93.ogg?token=ojyFc0R7oB4fAx-W6qc58xyHwrjF_aNvBJDFImYBfRK22a_xYpJAFWbTf7ZuIFajQLjW_BHQvLwqGuhDG-rQKrZ4XAXe1KDUIOqhzAmvAQWsCtLfc0um35_7SBY0ojlUEzRc0Ls2eVI-3Z4ogS5bAZbzeO7uDKCdxUJr0U1INvezgibWnn0oui6ut2zhV-p1kuhi1ib3U4AtnOMK2CjW-UdY9t1YOO418p5h4wDpsLzPv-NFciGGY5MlhqrNmAdEZHgCIkyXxJFlKM3-tzZr310ExfB_3RC8swd7C1m6lpqTEHAm6Kk3myMVYcRg2k_yjjRrdR_MPxr5sVeDgbdQQA",
+  "document_url": null,
+  "document_filename": null,
+  "document_description": null,
+  "telegram_post_link": null,
+  "downloaded_media": [
+    {
+      "type": "audio",
+      "filename": "PriceNerd_740519_audio.ogg",
+      "size": 712983
+    }
+  ],
+  "fetched_at": "2026-11-28T21:05:10Z"
+}
