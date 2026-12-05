@@ -1,0 +1,24 @@
+{
+  "message_id": "7654",
+  "channel": "Pirimod",
+  "channel_url": "https://telegram.me/s/Pirimod",
+  "content": "00:00 🤍",
+  "timestamp": "00:00",
+  "photo_url": "https://cdn4.telesco.pe/file/jc7VNX4ZbV-Z2UQF0Aoq-MP0z37dBiUpl1Al6j-bbv17al-oAbUK3wiIaTtBhUDt4RK2IjKl96OIXEwMZ6lTKhP_mtYdw04CUQNypQL-k0SYOarZqFseFsqeAbYTYZ8bJZFB98rrCUsRTtmW1CtJ_49m6i6kGu3bMRJjy3Pv536U14dtQUpxYP7nQ8RVPDAepHACf7Qst8huOwLRidhXPH-Ydubh6wy0oO8hOwKLzBds96vk-A1lVsdrirhhcDOZ1PHrQwptz7HuC5NuwVchzh_90fcoxX6-goMrC1s-HeCoqeDJ-nT6U6emyYbXZec6OJcGNT7HbJzMKa5sGWmgOw.jpg",
+  "photo_count": 1,
+  "video_url": null,
+  "video_thumb_url": null,
+  "audio_url": null,
+  "document_url": null,
+  "document_filename": null,
+  "document_description": null,
+  "telegram_post_link": "https://t.me/Pirimod/7654",
+  "downloaded_media": [
+    {
+      "type": "photo",
+      "filename": "Pirimod_7654_photo_0.jpg",
+      "size": 41209
+    }
+  ],
+  "fetched_at": "2026-12-05T21:19:33Z"
+}
