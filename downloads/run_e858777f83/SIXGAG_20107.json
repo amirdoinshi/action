@@ -1,0 +1,24 @@
+{
+  "message_id": "20107",
+  "channel": "SIXGAG",
+  "channel_url": "https://telegram.me/s/SIXGAG",
+  "content": "[#video](?q=%23video) / [#meme](?q=%23meme)  \n[@SIXGAG](https://t.me/SIXGAG)",
+  "timestamp": "23:42",
+  "photo_url": null,
+  "photo_count": 0,
+  "video_url": "https://cdn4.telesco.pe/file/8e6bde002c.mp4?token=FeNISzlwwGE6pugCAXWQoFDJGGvk86Keg6yKhjwEnj_XS-XK1Sl5J5dwQ8IaMri2OFmPU-LeEvT9u7_CfcJVj4uSrbdd86Flx9d-o_XwoJ_x0K_NzXNM_a-YxQxl2HA8ZO0ZZdj1YY8vLCDIxnZjbZzgZtLskNo01IopUurrhhBpEYZKqx0bfjbshQeJd26JJUv6VuyFVSj-9NK7F2GE4HDkPgEPN6K34yl_uNg8Je9jHjcWDBhhR-JtyKM8MgXATLkY1gYY671WPCU2lDKeDAUQQUiY28lJ5BXstUiEjTCD7Sy0PG_OmL6cC6xJr4EgXZG1Dh5Gqe9KmYIaSyrkkQ",
+  "video_thumb_url": "https://cdn4.telesco.pe/file/R_H0M4L0y6EpX5YvvqMBBfQ7KsV9DdLo2EVaMWdIZnev3hcaI75zGeUFCfrA9TSeacUutnJ0IVtbpcYIioKjJr7G-bNt8tFlUFhnf4mNw3f3kG87_z73rIMGvM0x5G2NIQ9UNaKzF52YuboHfYGyXmB1DnadCGLFghLUNcMwj0raZ9eSD4MX2KyN4xuNszz4MMohYbnu-mXGrdYFLsys5OzvgmIAP411HMcc-6_ivbjWCVJiVOfuatxiy_BOqfdMJLbtD64HyfWgyo_eCSgNMQFVk2OcxrUtC3dLySjcD2Nb26aaet5F0OJ-sjSRWmB2z-7mBUX9Ry2fjGKOrGMmAQ",
+  "audio_url": null,
+  "document_url": null,
+  "document_filename": null,
+  "document_description": null,
+  "telegram_post_link": "https://t.me/SIXGAG/20107",
+  "downloaded_media": [
+    {
+      "type": "video",
+      "filename": "SIXGAG_20107_video.mp4",
+      "size": 924965
+    }
+  ],
+  "fetched_at": "2026-12-06T21:13:27Z"
+}
