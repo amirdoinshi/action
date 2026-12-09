@@ -1,0 +1,24 @@
+{
+  "message_id": "155771",
+  "channel": "sut_tw",
+  "channel_url": "https://telegram.me/s/sut_tw",
+  "content": "[@sut_tw](https://t.me/sut_tw)",
+  "timestamp": "22:48",
+  "photo_url": "https://cdn4.telesco.pe/file/TdIoOZ7lB09L9wdxsN-8gQHItAKXVpa_X6BiD2yfmS_T137zrO1gPswPbkO4w2hFOC52gmCVF14DMBUlyukCh0-vZIQ-l7Kq7HC5fnhpzSmwpa_T_buNIFAGS1P0vRQk8fjefqqRwmzubcEYCs27CTdgvYqw9weVf40CvUV6SLkuEvrkVUjknWgnW50Os_uSj_bnIjjperD05oxzxXsXEBpkZeb_RshqhZZH-bA5G5KAUpVPI3RcxSmDQj2e5_fiWM1v9yQ3X9sG7doie8Qz_nhxCBM-na0IZdfktx6tEfwSlpDc0EJrE1wjFwyJQJP-05FzYAvTrfEWdBwSNqAtvg.jpg",
+  "photo_count": 1,
+  "video_url": null,
+  "video_thumb_url": null,
+  "audio_url": null,
+  "document_url": null,
+  "document_filename": null,
+  "document_description": null,
+  "telegram_post_link": "https://t.me/sut_tw/155771",
+  "downloaded_media": [
+    {
+      "type": "photo",
+      "filename": "sut_tw_155771_photo_0.jpg",
+      "size": 72131
+    }
+  ],
+  "fetched_at": "2026-12-09T19:34:02Z"
+}
