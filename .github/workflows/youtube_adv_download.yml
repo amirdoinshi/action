@@ -243,7 +243,17 @@ jobs:
 
       - name: Install tools
         run: |
-          pip install -q -U "yt-dlp[default]"
+          pip install -q -U --pre "yt-dlp[default]" bgutil-ytdlp-pot-provider==2.0.2
+
+      - name: Start PO Token provider
+        run: |
+          docker run -d --name bgutil -p 127.0.0.1:4416:4416 \
+            brainicism/bgutil-ytdlp-pot-provider:2.0.2
+          for i in $(seq 1 20); do
+            curl -sf http://127.0.0.1:4416/ping && break
+            sleep 1
+          done
+
       - name: Create or checkout temporary branch
         if: github.event.inputs.upload_method == 'temp_branch' && github.event.inputs.branch_name != ''
         run: |
@@ -367,6 +377,11 @@ jobs:
             DESC_ARGS="--write-description"
           fi
 
+          PROXY_ARGS=""
+          if [ -n "$YT_PROXY" ]; then
+            PROXY_ARGS="--proxy $YT_PROXY"
+          fi
+
           set +e  # Temporarily disable exit on error
           
           yt-dlp \
@@ -375,10 +390,12 @@ jobs:
             --newline \
             --write-thumbnail \
             --write-info-json \
-            --extractor-args "youtube:player_client=default,-android_vr" \
+            --extractor-args "youtube:player_client=mweb,web_safari,tv" \
+            --extractor-args "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416" \
             --fragment-retries infinite \
             --socket-timeout 60 \
             --concurrent-fragments "${FRAGMENTS}" \
+            $PROXY_ARGS \
             $FORMAT_ARGS \
             $SECTION_ARGS \
             $SUBTITLE_ARGS \
@@ -389,7 +406,7 @@ jobs:
             $PLAYLIST_ARGS \
             $COOKIE_ARGS \
             --output-na-placeholder "" \
-            -o "$OUTPUT_FOLDER/%(playlist_index)02d%(playlist_index& - )s%(title)s [%(id)s].%(ext)s" \ \
+            -o "$OUTPUT_FOLDER/%(playlist_index)02d%(playlist_index& - )s%(title)s [%(id)s].%(ext)s" \
             $EXTRA_ARGS \
             "$URL"
           
@@ -414,6 +431,7 @@ jobs:
         env:
           INPUT_COOKIES: ${{ github.event.inputs.cookies }}
           SECRET_YT_COOKIES: ${{ secrets.YT_COOKIES }}
+          YT_PROXY: ${{ secrets.YT_PROXY }}
 
       - name: Split oversized files (repository/temp_branch mode)
         if: github.event.inputs.upload_method == 'repository' || github.event.inputs.upload_method == 'temp_branch'
