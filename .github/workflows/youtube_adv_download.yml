@@ -390,7 +390,7 @@ jobs:
             --newline \
             --write-thumbnail \
             --write-info-json \
-            --extractor-args "youtube:player_client=mweb,web_safari,tv" \
+            --extractor-args "youtube:player_client=default,-android_vr" \
             --extractor-args "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416" \
             --fragment-retries infinite \
             --socket-timeout 60 \
